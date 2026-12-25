@@ -1,0 +1,71 @@
+
+.my-bookings-page {
+  min-height: 100vh;
+  background: #fff7f5;
+  font-family: Arial, sans-serif;
+}
+
+.bookings-header {
+  background: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.bookings-header h2 {
+  color: #e76b61;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bookings-content {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.bookings-content h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.bookings-content > p {
+  color: #777;
+}
+
+.bookings-empty-card {
+  background: white;
+  border-radius: 16px;
+  padding: 55px 25px;
+  margin-top: 35px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.bookings-empty-card > svg {
+  color: #e76b61;
+}
+
+.bookings-empty-card p {
+  color: #777;
+  line-height: 1.6;
+  max-width: 450px;
+  margin: 15px auto 25px;
+}
+
+.explore-bookings-btn {
+  display: inline-block;
+  background: #e76b61;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+}

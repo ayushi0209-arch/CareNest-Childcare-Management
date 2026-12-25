@@ -1,0 +1,64 @@
+
+.provider-bookings-page {
+  min-height: 100vh;
+  background: #fff7f5;
+  font-family: Arial, sans-serif;
+}
+
+.provider-bookings-header {
+  background: white;
+  padding: 20px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.provider-bookings-header a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e76b61;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.provider-bookings-header h2 {
+  color: #e76b61;
+}
+
+.provider-bookings-content {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.provider-bookings-content > svg {
+  color: #e76b61;
+}
+
+.provider-bookings-content h1 {
+  color: #333;
+  margin: 15px 0;
+}
+
+.provider-bookings-content p {
+  color: #777;
+}
+
+.no-provider-bookings {
+  background: white;
+  padding: 45px 20px;
+  margin-top: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.no-provider-bookings svg {
+  color: #e76b61;
+}
+
+.no-provider-bookings h3 {
+  color: #333;
+  margin: 15px 0;
+}

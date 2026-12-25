@@ -1,0 +1,98 @@
+
+.my-profile-page {
+  min-height: 100vh;
+  background: #fff7f5;
+  font-family: Arial, sans-serif;
+}
+
+.profile-header {
+  background: white;
+  padding: 20px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.profile-header h2 {
+  color: #e76b61;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  text-decoration: none;
+}
+
+.profile-content {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.profile-content h1 {
+  color: #333;
+}
+
+.profile-content > p {
+  color: #777;
+}
+
+.profile-card {
+  background: white;
+  margin-top: 30px;
+  padding: 40px 25px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.profile-avatar {
+  width: 85px;
+  height: 85px;
+  margin: auto;
+  border-radius: 50%;
+  background: #ffe3df;
+  color: #e76b61;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-card h2 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.profile-role {
+  background: #ffe3df;
+  color: #e76b61;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.profile-info {
+  max-width: 400px;
+  margin: 35px auto 0;
+  text-align: left;
+}
+
+.profile-info div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.profile-info svg {
+  color: #e76b61;
+  min-width: 20px;
+}

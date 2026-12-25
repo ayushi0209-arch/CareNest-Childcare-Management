@@ -1,0 +1,114 @@
+
+.centre-details-page {
+  min-height: 100vh;
+  background: #fff7f5;
+  padding: 40px 8%;
+  font-family: inherit;
+}
+
+.centre-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e76b61;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.centre-details-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.centre-details-banner {
+  background: linear-gradient(135deg, #ffe0dc, #fff0ed);
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.centre-details-banner span {
+  font-size: 55px;
+}
+
+.centre-details-banner h1 {
+  color: #29364a;
+  font-size: 32px;
+  margin: 15px 0 8px;
+}
+
+.centre-details-banner p {
+  color: #777;
+  margin: 0;
+}
+
+.centre-details-content {
+  padding: 35px;
+}
+
+.centre-details-content h2 {
+  color: #29364a;
+  margin-bottom: 12px;
+}
+
+.centre-details-content > p {
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.centre-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 15px;
+  border-bottom: 1px solid #f1e8e6;
+}
+
+.centre-detail-item svg {
+  color: #e76b61;
+  min-width: 22px;
+}
+
+.centre-detail-item strong {
+  color: #29364a;
+}
+
+.centre-detail-item p {
+  color: #777;
+  margin: 5px 0 0;
+}
+
+.centre-message {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: #29364a;
+}
+
+.centre-message a {
+  color: #e76b61;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .centre-details-page {
+    padding: 25px 15px;
+  }
+
+  .centre-details-banner h1 {
+    font-size: 25px;
+  }
+
+  .centre-details-content {
+    padding: 22px;
+  }
+}

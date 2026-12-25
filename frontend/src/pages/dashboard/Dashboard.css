@@ -1,0 +1,184 @@
+
+/* Common Dashboard Styling */
+
+.parent-dashboard,
+.provider-dashboard {
+  min-height: 100vh;
+  background: #fff7f5;
+  color: #34334a;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+  background: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-brand,
+.dashboard-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard-brand {
+  color: #e76b61;
+}
+
+.dashboard-brand h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.dashboard-profile button {
+  background: #e76b61;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.parent-content,
+.provider-content {
+  padding: 35px 5%;
+}
+
+.parent-welcome,
+.provider-welcome {
+  background: linear-gradient(120deg, #ffe1dc, #fcebf4);
+  padding: 35px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.parent-welcome h1,
+.provider-welcome h1 {
+  font-size: 30px;
+  margin: 0 0 10px;
+}
+
+.parent-welcome p,
+.provider-welcome p {
+  color: #666;
+  margin: 0;
+}
+
+.parent-stats,
+.provider-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.parent-stat-card,
+.provider-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.parent-stat-card svg,
+.provider-stat-card svg {
+  color: #e76b61;
+  width: 30px;
+  height: 30px;
+}
+
+.parent-stat-card h3,
+.provider-stat-card h3 {
+  margin-bottom: 8px;
+}
+
+.parent-stat-card p {
+  color: #777;
+}
+
+.provider-stat-card h2 {
+  color: #e76b61;
+  font-size: 28px;
+}
+
+.parent-booking-section,
+.provider-management {
+  margin-bottom: 30px;
+}
+
+.parent-actions,
+.provider-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.parent-actions button,
+.provider-actions button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  color: #444;
+  border: 1px solid #f1d5d0;
+  padding: 16px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.parent-actions button:hover,
+.provider-actions button:hover {
+  background: #fff0ed;
+}
+
+.provider-tip,
+.parent-tip {
+  background: white;
+  padding: 22px;
+  border-left: 5px solid #e76b61;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.provider-tip p,
+.parent-tip p {
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .dashboard-header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .dashboard-profile {
+    flex-wrap: wrap;
+  }
+
+  .parent-stats,
+  .provider-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .parent-welcome,
+  .provider-welcome {
+    padding: 22px;
+  }
+
+  .parent-welcome h1,
+  .provider-welcome h1 {
+    font-size: 23px;
+  }
+}

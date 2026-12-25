@@ -1,0 +1,107 @@
+
+.my-centres-page {
+  min-height: 100vh;
+  background: #fff7f5;
+  font-family: Arial, sans-serif;
+}
+
+.my-centres-header {
+  background: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.my-centres-header a {
+  text-decoration: none;
+  color: #e76b61;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.my-centres-header h2 {
+  color: #e76b61;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.my-centres-content {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 25px;
+}
+
+.my-centres-content h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.my-centres-content > p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.no-centres {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 15px;
+  color: #777;
+}
+
+.no-centres svg {
+  color: #e76b61;
+}
+
+.no-centres h3 {
+  color: #333;
+}
+
+.no-centres a {
+  display: inline-block;
+  margin-top: 15px;
+  background: #e76b61;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.centres-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.centre-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.centre-card h2 {
+  color: #e76b61;
+}
+
+.centre-card p {
+  color: #666;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+@media (max-width: 600px) {
+  .my-centres-header {
+    padding: 15px;
+  }
+
+  .my-centres-content {
+    margin: 30px auto;
+  }
+}
