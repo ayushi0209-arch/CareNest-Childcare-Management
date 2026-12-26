@@ -23,7 +23,7 @@ function MyCentres() {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/centres/my",
+          "http://https://carenest-backend-qpkh.onrender.com/api/centres/my",
           {
             method: "GET",
             headers: {

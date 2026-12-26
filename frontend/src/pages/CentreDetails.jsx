@@ -14,7 +14,7 @@ function CentreDetails() {
   useEffect(() => {
     const fetchCentre = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/centres");
+        const response = await fetch("http://https://carenest-backend-qpkh.onrender.com/api/centres");
 
         if (!response.ok) {
           throw new Error("Unable to fetch centre details");
